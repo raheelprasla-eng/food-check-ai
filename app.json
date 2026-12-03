@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "FoodCheck",
+    "slug": "foodcheck",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "FoodCheck uses the camera to read food package labels."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "FoodCheck needs photo access to scan food labels.",
+          "cameraPermission": "FoodCheck needs camera access to scan food labels."
+        }
+      ]
+    ]
+  }
+}
